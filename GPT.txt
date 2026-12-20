@@ -1,3 +1,1 @@
-GPT-6 write-access check
-
-This file was created by ChatGPT through the GitHub integration to verify repository write access.
+Hello, World!
